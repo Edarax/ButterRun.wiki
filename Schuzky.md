@@ -1,13 +1,13 @@
-1.3.2018 první přednáška design počítačových her.
+_1.3.2018_ první přednáška design počítačových her.
 
-8.3.2018 druhá přednáška design počítačových her. Zde jsme se rozdělili do týmu a vybrali jsme si na čem začneme pracovat.
+_8.3.2018_ druhá přednáška design počítačových her. Zde jsme se rozdělili do týmu a vybrali jsme si na čem začneme pracovat.
 
-9.3.2018 Zůčastnil jsem se přednášky úvodu do unity, kterou pro nás připravil pan Vaněček.
+_9.3.2018_ Zůčastnil jsem se přednášky úvodu do unity, kterou pro nás připravil pan Vaněček.
 
-14.3.2018 proběhla schůzka s mým týmem grafiků. Zde jsme probírali základní mechaniky a překážky do hry a stanovili jsme základ hry.
+_14.3.2018_ proběhla schůzka s mým týmem grafiků. Zde jsme probírali základní mechaniky a překážky do hry a stanovili jsme základ hry.
 
-16.3.2018 jsme měli další přednášku k Unity
+_16.3.2018_ jsme měli další přednášku k Unity
 
-19.3.2018 jsem se sešel s panem Vaněčkem ohledně DSP dokumentu podepsal mi ho, ale řekl že mu ho mám přinést vylepšený do 23.3.2018. 
+_19.3.2018_ jsem se sešel s panem Vaněčkem ohledně DSP dokumentu podepsal mi ho, ale řekl že mu ho mám přinést vylepšený do 23.3.2018. 
 
 
