@@ -1,0 +1,1 @@
+14.3. 2018 proběhla schůzka s mým týmem grafiků. Zde jsme probírali základní mechaniky a překážky do hry a stanovili jsme základ hry.
