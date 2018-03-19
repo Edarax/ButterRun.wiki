@@ -1,1 +1,1 @@
-_19.3. 2018_ - Zrpovznil jsem git a začal jsme pracovat na prototypu. Základy jako chození postavy apod.
+_19.3. 2018_ - Zprovznil jsem git a začal jsme pracovat na prototypu. Základy jako chození postavy apod.
