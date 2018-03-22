@@ -1,0 +1,1 @@
+1. Prototyp byl úspěšně dokončen 21.3. 2018 má vlastní git na https://github.com/Edarax/Prototyp-1-of-Butter-Run
