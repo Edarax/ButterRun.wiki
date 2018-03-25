@@ -12,4 +12,5 @@ _19.3.2018_ jsem se sešel s panem Vaněčkem ohledně DSP dokumentu podepsal mi
 
 _22.3.2018_ 3. přednáška předmětu game design, zde jsme představovali naše prototypy. 
 
+_23.3.2018_ 3. přednáška úvod do unity, dělali jsem menu a GUI
 
