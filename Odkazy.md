@@ -1,1 +1,5 @@
 [Design dokument](https://goo.gl/UXYns4)
+
+[DSP](https://drive.google.com/open?id=1uLe4A0oFyKpjJEdyOcnRBdgmiSahtW82)
+
+[WBS](https://drive.google.com/open?id=1Yd70VBXvuDDoFM2nYFGw-18Hfoi1cgPf)
