@@ -9,3 +9,5 @@
 [1. Prototyp (Mechaniky)](https://github.com/Edarax/Prototyp-1-of-Butter-Run)
 
 [OOD](https://drive.google.com/open?id=1m7ify0BVNSBx5mgQYmP8emT-70Evx45t)
+
+[Testování](https://drive.google.com/open?id=1r4jkBYj8eWR9GKgbgEUa-SN9B5JuW5SP)
