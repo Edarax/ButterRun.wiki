@@ -14,3 +14,8 @@ _22.3.2018_ 3. přednáška předmětu game design, zde jsme představovali naš
 
 _23.3.2018_ 3. přednáška úvod do unity, dělali jsem menu a GUI
 
+_9.4.2018_ Schuzka s grafiky 
+
+_19.4.2018_ přednáška designu počítačových her
+
+_23.4.2018_ schuzka s grafiky
