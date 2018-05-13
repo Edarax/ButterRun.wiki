@@ -19,3 +19,7 @@ _9.4.2018_ Schuzka s grafiky
 _19.4.2018_ přednáška designu počítačových her
 
 _23.4.2018_ schuzka s grafiky
+
+_8.5.2018_ schůzka s grafiky
+
+_10.5.2018_ přednáška designu počítačových her předvádění hry
